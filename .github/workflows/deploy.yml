@@ -21,7 +21,7 @@ jobs:
         with: {path: app, fetch-depth: 0, ref: '${{ github.event.workflow_run.head_sha || github.sha }}'}
       - uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a
         with: {repository: ramideltoro/pricedip-wiki, path: wiki, ssh-key: '${{ secrets.WIKI_DEPLOY_KEY }}'}
-      - uses: actions/setup-node@db0fb3a98ed314b69026b6e8c9be26a7e2fe65a8
+      - uses: actions/setup-node@387287a7d32bdc8b6ab6db35e67b89becb1ef1b0
         with: {node-version: '22.22.1'}
       - name: Validate immutable sources
         run: |
